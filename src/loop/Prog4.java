@@ -1,0 +1,14 @@
+package loop;
+
+public class Prog4 {
+
+	
+	public static void main(String[] args) {
+		
+		for(int i=0;i<=255;i++) {
+			char c = (char) i;
+            System.out.println("ASCII Value: " + i + " Character: " + c);
+			
+		}
+	}
+}
